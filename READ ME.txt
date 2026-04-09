@@ -1,0 +1,5 @@
+Como rodar MS para csv
+
+python C:\Users\Bruna Miraya\Desktop\2-PSInSAR_Result\Arquivos_python\csv_to_kmz.py "C:\Users\Bruna Miraya\Desktop\2-PSInSAR_Result\Validacao\1-Inputs\MS_2024_preprocessed_long.csv" -o "C:\Users\Bruna Miraya\Desktop\2-PSInSAR_Result\Arquivos_python\MS to kmz"
+
+python ".\csv_to_kmz.py" ".\MS_2024_preprocessed_long.csv." -o ".\MS.kmz"
